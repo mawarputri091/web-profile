@@ -1,11 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>web profile</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Website Profile</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+
+  <div class="navbar" id="navbar">
+    <h1 class="navbrand">Mawar Putri Kirana</h1>
+    <ul class="navlink">
+      <li><a href="#tentang">Tentang saya</a></li>
+      <li><a href="#prestasi">Prestasi</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <section class="hero-section">
+    <img src="https://i.pinimg.com/736x/db/43/0d/db430db0026c2022ef7fac9ddd0c94d5.jpg" />
+  </section>
+
+  <h1 class="mt-3">Mawar Putri Kirana</h1>
+  <h2>XI PPLG 3</h2>
+
+  <!-- Tentang Saya -->
+  <section id="tentang" class="content-section">
+    <div class="biodata-card">
+      <h3><b>Tentang saya</b></h3>
+      <p>Hello everyone</p>
+      <p>Nama: Mawar Putri Kirana</p>
+      <p>Kelas: XI PPLG 3</p>
+      <p>Tempat, Tanggal Lahir: 09 Januari 2009</p>
+      <p>Alamat: Kutawaringin</p>
+    </div>
+  </section>
+
+  <!-- Prestasi -->
+  <section id="prestasi" class="content-section">
+    <div class="prestasi-card">
+      <h3><b>Prestasi</b></h3>
+      <p>Juara tari jaipong sekabupaten bandung</p>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="content-section">
+    <div class="galeri-card">
+      <h3><b>Galeri</b></h3>
+      <div class="galeri-images">
+         <img src="https://i.pinimg.com/736x/07/ab/e7/07abe7a6eb006847b7c7051f44a1f8a6.jpg" alt="Foto 1" class="galeri-img" />
+        <img src="https://i.pinimg.com/736x/16/44/e0/1644e0236ab44bd51540e28545871257.jpg" alt="Foto 2" class="galeri-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="content-section">
+    <div class="contact-card">
+      <h3><b>Contact</b></h3>
+      <p>WA: +6289696252909</p>
+      <p>IG: mwrptrkrna</p>
+      <p>X: akdnhwjw</p>
+      <p>Facebook: hdhdhdud</p>
+      <p>Tiktok: m</p>
+    </div>
+  </section>
+
+  <script>
+    // Navbar active link color change
+    const navLinks = document.querySelectorAll('.navlink a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+
+    // Galeri image click animation
+    const galeriImgs = document.querySelectorAll('.galeri-img');
+    galeriImgs.forEach(img => {
+      img.addEventListener('click', () => {
+        img.classList.add('clicked');
+        setTimeout(() => {
+          img.classList.remove('clicked');
+        }, 500);
+      });
+    });
+  </script>
 </body>
 </html>
